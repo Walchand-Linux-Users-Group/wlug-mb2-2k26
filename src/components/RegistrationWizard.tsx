@@ -147,6 +147,15 @@ const RegistrationWizard = () => {
     setIsSubmitting(true);
 
     try {
+      if (!supabase) {
+        // Backend is off, simulate successful registration for presentation
+        setTimeout(() => {
+          setIsSubmitted(true);
+          setIsSubmitting(false);
+        }, 1500);
+        return;
+      }
+
       // 1. Upload Files
       let profilePhotoUrl = "";
       let resumeUrl = "";
@@ -180,7 +189,9 @@ const RegistrationWizard = () => {
       console.error("Registration error:", error.message);
       alert("Registration failed: " + error.message);
     } finally {
-      setIsSubmitting(false);
+      if (supabase) {
+        setIsSubmitting(false);
+      }
     }
   };
 
