@@ -7,7 +7,7 @@ interface RecruitmentSectionProps {
 }
 
 const RecruitmentSection = ({ onOpenRegistration }: RecruitmentSectionProps) => {
-  const targetDate = new Date(2026, 1, 15, 23, 59, 59).getTime();
+  const targetDate = new Date(2027, 1, 15, 23, 59, 59).getTime();
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
     hours: 0,
@@ -92,28 +92,7 @@ const RecruitmentSection = ({ onOpenRegistration }: RecruitmentSectionProps) => 
                 MEMBER BOARD <span className="text-[2.3rem] md:text-[4.88rem] leading-none">2</span>
               </h2>
 
-              {/* Countdown */}
-              <div className="px-6 py-4 rounded-md border border-red-500/30 bg-red-500/10 text-center">
-                <p className="text-xs md:text-sm font-mono tracking-wider text-red-400 mb-2">
-                  APPLICATION CLOSES IN
-                </p>
 
-                <div className="flex gap-4 justify-center text-red-300 font-mono">
-                  {[
-                    { label: "DAYS", value: timeLeft.days },
-                    { label: "HRS", value: timeLeft.hours },
-                    { label: "MIN", value: timeLeft.minutes },
-                    { label: "SEC", value: timeLeft.seconds },
-                  ].map((t) => (
-                    <div key={t.label}>
-                      <span className="text-lg md:text-xl font-bold">
-                        {t.value}
-                      </span>
-                      <p className="text-[10px]">{t.label}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
 
               {/* Button */}
               <button

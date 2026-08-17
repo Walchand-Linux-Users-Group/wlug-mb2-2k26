@@ -1,4 +1,4 @@
- <h1 align="left">WLUG Member Board Drive-2</h1>
+<!--  <h1 align="left">WLUG Member Board Drive-2</h1>
 
 <!-- <p align="center">
   <img src="https://github.com/Atharv-K-979/wlug-mb2/blob/9794c54f29424e8ddb7c07f8faa55a96ab646e22/public/image%20(3).png" alt="Website Screenshot" width="100%" />
@@ -13,12 +13,26 @@
   <img src="https://github.com/Atharv-K-979/wlug-mb2/blob/9794c54f29424e8ddb7c07f8faa55a96ab646e22/public/image%20(6).png" alt="Website Screenshot" width="100%" />
 </p>  -->
 <!-- <h3 align="center">1. System Boot Sequence</h3> -->
+# 🚀 WLUG Member Board 2.0 (2026-27) – Hiring Portal
+
+An official and modern hiring platform built for the **Walchand Linux Users’ Group (WLUG)** at **Walchand College of Engineering, Sangli**.  
+
+##  Live Demo
+
+👉 [Visit Live Website](https://wlug-mb2.vercel.app/)
+
+---
+
+## 📸 Screenshots
+
+### Landing Page  
 <p align="center">
   <img src="https://github.com/Atharv-K-979/wlug-mb2/blob/9794c54f29424e8ddb7c07f8faa55a96ab646e22/public/image%20(4).png" alt="Boot Sequence" width="100%" style="border-radius: 10px;" />
 </p>
 
 <br />
 
+### Loader
 <!-- <h3 align="center">2. Main Interface</h3> -->
 <p align="center">
   <img src="https://github.com/Atharv-K-979/wlug-mb2/blob/9794c54f29424e8ddb7c07f8faa55a96ab646e22/public/image%20(3).png" alt="Landing Page" width="100%" style="border-radius: 10px;" />
@@ -26,10 +40,11 @@
 
 <br />
 
+### Registration Page
 <!-- <h3 align="center">3. Registration & System Lockdown</h3> -->
 <p align="center">
-  <img src="https://github.com/Atharv-K-979/wlug-mb2/blob/9794c54f29424e8ddb7c07f8faa55a96ab646e22/public/image%20(5).png" alt="Registration Form" width="48%" style="border-radius: 10px; display: inline-block; margin-right: 1%;" />
-  <img src="https://github.com/Atharv-K-979/wlug-mb2/blob/9794c54f29424e8ddb7c07f8faa55a96ab646e22/public/image%20(6).png" alt="Lockdown Mode" width="48%" style="border-radius: 10px; display: inline-block;" />
+  <img src="https://github.com/Atharv-K-979/wlug-mb2/blob/9794c54f29424e8ddb7c07f8faa55a96ab646e22/public/image%20(5).png" alt="Registration Form" width="50%" style="border-radius: 10px; display: inline-block; margin-right: 1%;" />
+  <img src="https://github.com/Atharv-K-979/wlug-mb2/blob/9794c54f29424e8ddb7c07f8faa55a96ab646e22/public/image%20(6).png" alt="Lockdown Mode" width="49%" style="border-radius: 10px; display: inline-block;" />
 </p>
 
 <!-- <h2>Developer:</h2>
@@ -59,8 +74,18 @@ npm run dev
   <li><code>VITE_SUPABASE_ANON_KEY</code> : Public API Key for Supabase</li>
   <li><code>SUPABASE_SERVICE_ROLE_KEY</code> : Secret Service Role Key (Required for Vercel Serverless Functions)</li>
 </ul>
-
 <hr />
 
+## 👥 Contributors
+
+- 🔰 [Atharv Kulkarni](https://github.com/Atharv-K-979) – Assistant Web Developer
+- 👨‍💻 [Jatin Vishwakarma](https://github.com/Atharv-K-979) – Assistant Web Developer
+
+
+## 📃 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+  
 <p align="center">© 2026 WCEWLUG, ALL RIGHTS RESERVED</p>
 <hr />
